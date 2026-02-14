@@ -1,0 +1,925 @@
+:root {
+    /* --- Pro Max 国风色彩系统 --- */
+
+    /* 朱砂红：主色，代表吉祥、庄重 */
+    --color-primary: #C93434;
+    --color-primary-dark: #8B1A1A;
+    --color-primary-light: #E57373;
+
+    /* 鎏金色：辅色，代表尊贵 */
+    --color-gold: #D4AF37;
+    --color-gold-light: #F3E5AB;
+    --color-bronze: #8C7853;
+
+    /* 墨色：文字 */
+    --color-ink: #2B2B2B;
+    --color-ink-light: #595959;
+    --color-ink-lighter: #8C8C8C;
+
+    /* 宣纸色：背景 */
+    --color-paper: #F9F4E8;
+    --color-paper-dark: #E6DCCD;
+
+    /* 功能色 */
+    --color-success: #4A7C59;
+    /* 竹青 */
+    --color-error: #C93434;
+    /* 朱红 */
+
+    /* --- 阴影与质感 --- */
+    --shadow-sm: 0 2px 8px rgba(43, 43, 43, 0.05);
+    --shadow-md: 0 8px 24px rgba(43, 43, 43, 0.08);
+    --shadow-lg: 0 16px 48px rgba(43, 43, 43, 0.12);
+    --shadow-gold: 0 4px 12px rgba(212, 175, 55, 0.3);
+
+    /* 纹理背景 - 模拟细腻宣纸 */
+    --bg-texture: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.08'/%3E%3C/svg%3E");
+
+    /* --- 字体系统 --- */
+    --font-base: "PingFang SC", "Microsoft YaHei", "Heiti SC", sans-serif;
+    --font-serif: "Kaiti SC", "STKaiti", "KaiTi", "楷体", "Songti SC", serif;
+    --font-title: "LiSu", "隶书", "STKaiti", "KaiTi", "楷体", cursive;
+}
+
+/* 基础重置 */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    -webkit-tap-highlight-color: transparent;
+    scrollbar-width: none;
+    /* Firefox */
+    -ms-overflow-style: none;
+    /* IE and Edge */
+}
+
+*::-webkit-scrollbar {
+    display: none;
+    /* Chrome, Safari and Opera */
+}
+
+body {
+    font-family: var(--font-base);
+    background-color: transparent;
+    /* 让位给动态背景组件 */
+    color: var(--color-ink);
+    line-height: 1.6;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    min-height: 100vh;
+}
+
+#root {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.container {
+    width: 100%;
+    max-width: 480px;
+    /* 移动端优先，限制最大宽度 */
+    margin: 0 auto;
+    padding: 24px 20px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+/* 文本工具类 */
+.text-center {
+    text-align: center;
+}
+
+.font-serif {
+    font-family: var(--font-serif);
+}
+
+.font-title {
+    font-family: var(--font-title);
+}
+
+.color-primary {
+    color: var(--color-primary);
+}
+
+.color-gold {
+    color: var(--color-gold);
+}
+
+.color-ink-light {
+    color: var(--color-ink-light);
+}
+
+/* 组件：卡片 */
+.card {
+    background-color: rgba(255, 255, 255, 0.4);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 16px;
+    padding: 30px 20px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    margin-bottom: 24px;
+    transition: transform 0.3s ease;
+}
+
+/* 组件：印章 */
+.seal {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid var(--color-primary);
+    color: var(--color-primary);
+    padding: 4px 10px;
+    font-family: var(--font-serif);
+    font-weight: bold;
+    border-radius: 4px;
+    position: relative;
+    background-color: rgba(201, 52, 52, 0.05);
+}
+
+/* 组件：按钮 */
+.btn-ink {
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
+    color: #fff;
+    border: none;
+    padding: 14px 32px;
+    font-size: 1.1rem;
+    font-family: var(--font-serif);
+    border-radius: 50px;
+    cursor: pointer;
+    letter-spacing: 1px;
+    box-shadow: 0 4px 12px rgba(201, 52, 52, 0.3);
+    transition: all 0.2s ease;
+    width: 100%;
+}
+
+.btn-ink:active {
+    transform: scale(0.98);
+    box-shadow: 0 2px 6px rgba(201, 52, 52, 0.3);
+}
+
+.btn-ink:disabled {
+    background: #ccc;
+    box-shadow: none;
+    cursor: not-allowed;
+}
+
+.btn-outline {
+    background: transparent;
+    color: var(--color-primary);
+    border: 1px solid var(--color-primary);
+    padding: 13px 32px;
+    font-size: 1.1rem;
+    font-family: var(--font-serif);
+    border-radius: 50px;
+    cursor: pointer;
+    width: 100%;
+    transition: all 0.2s ease;
+}
+
+.btn-outline:active {
+    background-color: rgba(201, 52, 52, 0.05);
+}
+
+/* 动画 */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in {
+    animation: fadeIn 0.6s ease-out forwards;
+}
+
+.fade-in-delay-1 {
+    animation-delay: 0.1s;
+    opacity: 0;
+}
+
+.fade-in-delay-2 {
+    animation-delay: 0.2s;
+    opacity: 0;
+}
+
+.fade-in-delay-3 {
+    animation-delay: 0.3s;
+    opacity: 0;
+}
+
+/* 装饰边框 */
+.border-decorative {
+    position: relative;
+    padding: 20px;
+}
+
+.border-decorative::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    border: 1px solid var(--color-gold);
+    border-radius: 12px;
+    pointer-events: none;
+}
+
+.border-decorative::after {
+    content: "";
+    position: absolute;
+    top: 4px;
+    left: 4px;
+    right: 4px;
+    bottom: 4px;
+    border: 1px dashed var(--color-gold);
+    border-radius: 8px;
+    pointer-events: none;
+    opacity: 0.6;
+}
+
+/* ==================== */
+/* 喜庆装饰 & 祥云背景 */
+/* ==================== */
+
+.festive-bg {
+    position: relative;
+    overflow: hidden;
+}
+
+.festive-bg::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background:
+        radial-gradient(ellipse 200px 60px at -5% 12%, rgba(201, 52, 52, 0.06) 0%, transparent 70%),
+        radial-gradient(ellipse 180px 50px at 105% 20%, rgba(212, 175, 55, 0.05) 0%, transparent 70%),
+        radial-gradient(ellipse 220px 70px at -10% 85%, rgba(201, 52, 52, 0.04) 0%, transparent 70%),
+        radial-gradient(ellipse 160px 50px at 110% 90%, rgba(212, 175, 55, 0.04) 0%, transparent 70%);
+    pointer-events: none;
+    z-index: 0;
+}
+
+.festive-bg>* {
+    position: relative;
+    z-index: 1;
+}
+
+.festive-glow {
+    position: absolute;
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(212, 175, 55, 0.15) 0%, transparent 70%);
+    animation: floatGlow 6s ease-in-out infinite;
+    pointer-events: none;
+}
+
+@keyframes floatGlow {
+
+    0%,
+    100% {
+        transform: translateY(0px) scale(1);
+        opacity: 0.6;
+    }
+
+    50% {
+        transform: translateY(-20px) scale(1.1);
+        opacity: 1;
+    }
+}
+
+/* ==================== */
+/* 签筒组件 */
+/* ==================== */
+
+.qiantong {
+    position: relative;
+    width: 140px;
+    height: 240px;
+    margin: 0 auto;
+    perspective: 800px;
+    transform-style: preserve-3d;
+}
+
+.qiantong-body {
+    position: absolute;
+    bottom: 0;
+    left: 20px;
+    width: 100px;
+    height: 190px;
+    background: linear-gradient(90deg,
+            #4A2515 0%,
+            #6B3A2A 20%,
+            #8B5A3C 45%,
+            #7A4A2F 60%,
+            #6B3A2A 85%,
+            #4A2515 100%);
+    border-radius: 0 0 40px 40px;
+    box-shadow:
+        inset 0 -10px 30px rgba(0, 0, 0, 0.4),
+        inset 0 5px 15px rgba(255, 255, 255, 0.05),
+        5px 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* 木纹质感 */
+.qiantong-body::before {
+    content: "";
+    position: absolute;
+    top: 5px;
+    left: 5px;
+    right: 5px;
+    bottom: 25px;
+    background: repeating-linear-gradient(90deg,
+            rgba(255, 255, 255, 0) 0px,
+            rgba(255, 255, 255, 0.03) 1px,
+            rgba(255, 255, 255, 0) 2px),
+        repeating-linear-gradient(0deg,
+            transparent,
+            transparent 8px,
+            rgba(0, 0, 0, 0.05) 9px,
+            rgba(0, 0, 0, 0.05) 12px);
+    border-radius: 2px;
+    opacity: 0.8;
+}
+
+/* 签筒金字 */
+.qiantong-body::after {
+    content: "签";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #ffd700;
+    font-family: var(--font-title);
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.4);
+    background: linear-gradient(180deg, #ffd700 30%, #b8860b 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.qiantong-rim {
+    position: absolute;
+    bottom: 180px;
+    left: 10px;
+    width: 120px;
+    height: 25px;
+    background: linear-gradient(180deg,
+            #3E1E10 0%,
+            #5D3A1A 50%,
+            #3E1E10 100%);
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    z-index: 20;
+}
+
+/* ==================== */
+/* 竹签 (仪式页) */
+/* ==================== */
+
+.bamboo-stick {
+    position: absolute;
+    width: 8px;
+    /* 更细 */
+    border-radius: 1px 1px 0 0;
+    /* 平头 */
+    background: linear-gradient(90deg,
+            #C0A060 0%,
+            #E8D4A8 40%,
+            #D2B48C 60%,
+            #B09050 100%);
+    transform-origin: bottom center;
+    z-index: 10;
+    box-shadow: 1px 0 3px rgba(0, 0, 0, 0.15);
+}
+
+/* 签头红色区域 (平齐) */
+.bamboo-stick::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 25px;
+    /* 略长 */
+    background: linear-gradient(90deg, #A52929 0%, #C93434 50%, #8B1A1A 100%);
+    border-radius: 1px 1px 0 0;
+}
+
+.bamboo-stick-active {
+    z-index: 15;
+    width: 10px;
+    background: linear-gradient(90deg,
+            #D4B470 0%,
+            #F0E0B0 40%,
+            #E0C080 100%);
+    box-shadow:
+        0 -2px 10px rgba(212, 175, 55, 0.2),
+        2px 0 5px rgba(0, 0, 0, 0.2);
+}
+
+.bamboo-stick-active::before {
+    width: 100%;
+    height: 30px;
+    background: linear-gradient(90deg, #C93434 0%, #E04040 50%, #A52929 100%);
+    box-shadow: 0 0 5px rgba(201, 52, 52, 0.4);
+}
+
+/* ==================== */
+/* 结果页 - 真签展示 (细长仿真版) */
+/* ==================== */
+
+.fortune-stick {
+    position: relative;
+    width: 46px;
+    /* 真实比例 */
+    min-height: 400px;
+    /* 看起来很长 */
+    background: linear-gradient(90deg,
+            #C0A060 0%,
+            #E8D4A8 20%,
+            #F0E6C0 50%,
+            #E8D4A8 80%,
+            #C0A060 100%);
+    border-radius: 2px;
+    box-shadow:
+        4px 4px 12px rgba(0, 0, 0, 0.15),
+        -1px -1px 2px rgba(255, 255, 255, 0.3),
+        inset 0 0 10px rgba(139, 69, 19, 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 20px;
+    animation: stickAppear 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+/* 竹纹细节 */
+.fortune-stick::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: repeating-linear-gradient(180deg,
+            transparent,
+            transparent 60px,
+            rgba(139, 69, 19, 0.05) 60px,
+            rgba(139, 69, 19, 0.05) 61px);
+    pointer-events: none;
+}
+
+.fortune-stick-head {
+    width: 100%;
+    height: 70px;
+    background: linear-gradient(180deg,
+            #B02828 0%,
+            #D04040 20%,
+            #C93434 60%,
+            #8B1A1A 100%);
+    border-radius: 2px 2px 0 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    position: relative;
+    z-index: 2;
+}
+
+.fortune-stick-number {
+    font-size: 0.8rem;
+    font-weight: bold;
+    color: #FFD700;
+    font-family: var(--font-serif);
+    writing-mode: vertical-rl;
+    /* 竖排 */
+    letter-spacing: 2px;
+    text-shadow: 0 1px 1px rgba(0, 0, 0, 0.3);
+}
+
+.fortune-stick-chars {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    padding: 24px 0;
+    position: relative;
+    z-index: 2;
+}
+
+.fortune-stick-char {
+    font-size: 24px;
+    font-weight: bold;
+    color: #2B2B2B;
+    font-family: "Kaiti SC", "STKaiti", var(--font-serif);
+    /* 楷体更像 */
+    text-shadow: 0 1px 0 rgba(255, 255, 255, 0.2);
+    line-height: 1;
+}
+
+@keyframes stickAppear {
+    0% {
+        opacity: 0;
+        transform: translateY(100px) rotate(-5deg);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0) rotate(0deg);
+    }
+}
+
+/* ==================== */
+/* 更加丝滑的摇签动画 */
+/* ==================== */
+
+@keyframes shake {
+    0% {
+        transform: rotate3d(0, 0, 1, 0deg) translateY(0);
+    }
+
+    10% {
+        transform: rotate3d(0, 0, 1, -3deg) translateY(0);
+    }
+
+    20% {
+        transform: rotate3d(0, 0, 1, 3deg) translateY(-2px);
+    }
+
+    30% {
+        transform: rotate3d(0, 0, 1, -4deg) translateY(0);
+    }
+
+    40% {
+        transform: rotate3d(0, 0, 1, 4deg) translateY(-4px);
+    }
+
+    50% {
+        transform: rotate3d(0, 0, 1, -3deg) translateY(0);
+    }
+
+    60% {
+        transform: rotate3d(0, 0, 1, 3deg) translateY(-2px);
+    }
+
+    70% {
+        transform: rotate3d(0, 0, 1, -2deg) translateY(0);
+    }
+
+    80% {
+        transform: rotate3d(0, 0, 1, 2deg) translateY(-1px);
+    }
+
+    90% {
+        transform: rotate3d(0, 0, 1, -1deg) translateY(0);
+    }
+
+    100% {
+        transform: rotate3d(0, 0, 1, 0deg) translateY(0);
+    }
+}
+
+.shake-anim {
+    animation: shake 0.6s cubic-bezier(0.36, 0.07, 0.19, 0.97) infinite;
+    /* 更自然的缓动 */
+    transform-origin: bottom center;
+}
+
+@keyframes stickBounce {
+
+    0%,
+    100% {
+        transform: translateY(0) rotate(var(--stick-rotate, 0deg));
+    }
+
+    50% {
+        transform: translateY(-10px) rotate(var(--stick-rotate, 0deg));
+    }
+
+    /* 增加弹跳幅度 */
+}
+
+.stick-bounce {
+    animation: stickBounce 0.3s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+@keyframes stickFlyOut {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+    }
+
+    40% {
+        transform: translateY(-150px) rotate(-2deg);
+        opacity: 1;
+    }
+
+    /* 飞出 */
+    100% {
+        transform: translateY(-100px) rotate(-20deg) translateX(100px);
+        opacity: 0;
+    }
+
+    /* 抛物线落下消失 */
+}
+
+/* ==================== */
+/* 铜钱起卦 */
+/* ==================== */
+
+.coin-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    perspective: 800px;
+    margin-bottom: 30px;
+}
+
+.coin {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    position: relative;
+    transform-style: preserve-3d;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.coin-face {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    backface-visibility: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    border: 4px solid #B8860B;
+}
+
+.coin-front {
+    background: radial-gradient(circle, #F9F4E8 30%, #E8D4A8 70%);
+    color: #5D3A1A;
+    font-family: var(--font-serif);
+    font-size: 14px;
+    /* 乾隆通宝布局模拟 */
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    align-items: center;
+    justify-items: center;
+    line-height: 1;
+}
+
+.coin-front::before {
+    content: "";
+    /* 方孔 */
+    position: absolute;
+    width: 16px;
+    height: 16px;
+    background: #5D3A1A;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 2px;
+}
+
+.coin-back {
+    background: radial-gradient(circle, #E8D4A8 30%, #D4AF37 70%);
+    color: #5D3A1A;
+    transform: rotateY(180deg);
+}
+
+.coin-back::before {
+    content: "";
+    /* 方孔 */
+    position: absolute;
+    width: 16px;
+    height: 16px;
+    background: #5D3A1A;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 2px;
+}
+
+/* 投掷动画 */
+@keyframes toss-spin {
+    0% {
+        transform: translateY(0) rotateX(0);
+    }
+
+    50% {
+        transform: translateY(-150px) rotateX(720deg) rotateZ(180deg);
+    }
+
+    100% {
+        transform: translateY(0) rotateX(1440deg);
+    }
+
+    /* 结束时归位，由JS控制最终面 */
+}
+
+.coin.tossing {
+    animation: toss-spin 0.8s ease-in-out infinite;
+}
+
+/* 爻线预览 */
+.hexagram-preview {
+    display: flex;
+    flex-direction: column-reverse;
+    /* 从下往上画 */
+    gap: 8px;
+    margin-bottom: 20px;
+    height: 140px;
+    justify-content: flex-end;
+    /* 底部对齐? No, we want fixed slots */
+    width: 120px;
+    margin: 0 auto 20px;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.yao-line {
+    width: 100%;
+    height: 12px;
+    border-radius: 2px;
+    position: relative;
+    background: rgba(0, 0, 0, 0.05);
+    /* 占位色 */
+}
+
+/* 阳爻 */
+.yao-yang {
+    background: #C93434;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+/* 阴爻 */
+.yao-yin {
+    background: transparent;
+}
+
+.yao-yin::before,
+.yao-yin::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    width: 42%;
+    height: 100%;
+    background: #C93434;
+    border-radius: 2px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+.yao-yin::before {
+    left: 0;
+}
+
+.yao-yin::after {
+    right: 0;
+}
+
+/* 变爻标记 (可选) */
+/* .yao-changing::after {
+    content: "•";
+} */
+
+
+/* ==================== */
+/* 仪式页进度条增强 */
+/* ==================== */
+
+.ritual-progress-bar {
+    width: 220px;
+    height: 6px;
+    background: rgba(212, 175, 55, 0.15);
+    border-radius: 3px;
+    overflow: hidden;
+    position: relative;
+}
+
+.ritual-progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--color-primary) 0%, #E04040 100%);
+    border-radius: 3px;
+    transition: width 0.1s linear;
+    position: relative;
+}
+
+.ritual-progress-fill::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    top: -2px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--color-primary);
+    box-shadow: 0 0 8px rgba(201, 52, 52, 0.4);
+}
+
+/* ==================== */
+/* 结果卡片主题增强 */
+/* ==================== */
+
+.result-card {
+    background: rgba(255, 255, 255, 0.65);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(212, 175, 55, 0.25);
+    border-radius: 20px;
+    padding: 28px 22px;
+    box-shadow:
+        0 8px 32px rgba(43, 43, 43, 0.06),
+        inset 0 1px 0 rgba(255, 255, 255, 0.6);
+    position: relative;
+    overflow: hidden;
+}
+
+/* 装饰角花 */
+.result-card::before {
+    content: "❋";
+    position: absolute;
+    top: 12px;
+    left: 16px;
+    font-size: 14px;
+    color: rgba(212, 175, 55, 0.25);
+}
+
+.result-card::after {
+    content: "❋";
+    position: absolute;
+    bottom: 12px;
+    right: 16px;
+    font-size: 14px;
+    color: rgba(212, 175, 55, 0.25);
+}
+
+/* 级别标签 */
+.level-badge {
+    display: inline-flex;
+    padding: 4px 16px;
+    background: rgba(201, 52, 52, 0.08);
+    border: 1.5px solid rgba(201, 52, 52, 0.3);
+    border-radius: 20px;
+    color: var(--color-primary);
+    font-weight: bold;
+    font-size: 0.85rem;
+    font-family: var(--font-serif);
+}
+
+/* 宜忌区域 */
+.yiji-box {
+    flex: 1;
+    padding: 12px;
+    border-radius: 10px;
+    text-align: center;
+    transition: transform 0.2s ease;
+}
+
+.yiji-box:active {
+    transform: scale(0.97);
+}
+
+.yiji-yi {
+    background: rgba(74, 124, 89, 0.08);
+    border: 1px solid rgba(74, 124, 89, 0.15);
+}
+
+.yiji-ji {
+    background: rgba(201, 52, 52, 0.08);
+    border: 1px solid rgba(201, 52, 52, 0.15);
+}
+
+/* 诗句区域 */
+.poem-line {
+    writing-mode: vertical-rl;
+    font-size: 1.35rem;
+    color: var(--color-ink);
+    letter-spacing: 3px;
+    line-height: 1.5;
+    font-family: var(--font-serif);
+}
+
+/* 按钮渐变增强 */
+.btn-ink {
+    background: linear-gradient(135deg, #D04040 0%, var(--color-primary) 40%, var(--color-primary-dark) 100%);
+    box-shadow:
+        0 4px 15px rgba(201, 52, 52, 0.35),
+        inset 0 1px 0 rgba(255, 255, 255, 0.15);
+}

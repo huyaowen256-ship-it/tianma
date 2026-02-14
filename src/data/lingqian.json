@@ -1,0 +1,762 @@
+[
+    {
+        "id": 1,
+        "level": "上上签",
+        "title": "天官赐福",
+        "poem": [
+            "鸿运当头喜气扬",
+            "求谋顺遂事事昌"
+        ],
+        "interpretation": "此签大吉，百事顺遂，贵人相助，福禄双全。",
+        "do": [
+            "祈福",
+            "开业",
+            "嫁娶"
+        ],
+        "avoid": [
+            "诉讼",
+            "争执"
+        ],
+        "luck_color": "正红",
+        "luck_direction": "正南",
+        "luck_number": 9
+    },
+    {
+        "id": 2,
+        "level": "中吉签",
+        "title": "柳暗花明",
+        "poem": [
+            "山重水复疑无路",
+            "柳暗花明又一村"
+        ],
+        "interpretation": "初时不顺，后必转机，坚持到底，必有收获。",
+        "do": [
+            "坚持",
+            "出行",
+            "访友"
+        ],
+        "avoid": [
+            "放弃",
+            "急进"
+        ],
+        "luck_color": "青绿",
+        "luck_direction": "东方",
+        "luck_number": 3
+    },
+    {
+        "id": 3,
+        "level": "下下签",
+        "title": "雪上加霜",
+        "poem": [
+            "屋漏更遭连夜雨",
+            "船迟又遇打头风"
+        ],
+        "interpretation": "运势低迷，宜静不宜动，谨防小人，守成为上。",
+        "do": [
+            "守旧",
+            "修身"
+        ],
+        "avoid": [
+            "投资",
+            "远行",
+            "动土"
+        ],
+        "luck_color": "玄黑",
+        "luck_direction": "北方",
+        "luck_number": 1
+    },
+    {
+        "id": 4,
+        "level": "上吉签",
+        "title": "金榜题名",
+        "poem": [
+            "十年寒窗无人问",
+            "一举成名天下知"
+        ],
+        "interpretation": "功名有望，学业大成，努力终有回报。",
+        "do": [
+            "求学",
+            "考试",
+            "晋升"
+        ],
+        "avoid": [
+            "懈怠",
+            "玩乐"
+        ],
+        "luck_color": "金黄",
+        "luck_direction": "西北",
+        "luck_number": 6
+    },
+    {
+        "id": 5,
+        "level": "中平签",
+        "title": "平淡是真",
+        "poem": [
+            "粗茶淡饭随缘过",
+            "富贵荣华莫强求"
+        ],
+        "interpretation": "平平安安即是福，知足常乐，切勿贪求无厌。",
+        "do": [
+            "持家",
+            "安稳"
+        ],
+        "avoid": [
+            "贪婪",
+            "冒险"
+        ],
+        "luck_color": "米白",
+        "luck_direction": "中央",
+        "luck_number": 5
+    },
+    {
+        "id": 6,
+        "level": "上上签",
+        "title": "旭日东升",
+        "poem": [
+            "旭日东升万象新",
+            "紫气东来福满门"
+        ],
+        "interpretation": "时来运转，前程似锦，生机勃勃，大有可为。",
+        "do": [
+            "创业",
+            "求职",
+            "修造"
+        ],
+        "avoid": [
+            "迟疑",
+            "退缩"
+        ],
+        "luck_color": "紫红",
+        "luck_direction": "正东",
+        "luck_number": 9
+    },
+    {
+        "id": 7,
+        "level": "中吉签",
+        "title": "枯木逢春",
+        "poem": [
+            "枯木逢春犹再发",
+            "人无两度再少年"
+        ],
+        "interpretation": "绝处逢生，机会难得，把握良机，不可错过。",
+        "do": [
+            "重试",
+            "复合"
+        ],
+        "avoid": [
+            "浪费",
+            "拖延"
+        ],
+        "luck_color": "翠绿",
+        "luck_direction": "东南",
+        "luck_number": 4
+    },
+    {
+        "id": 8,
+        "level": "下下签",
+        "title": "水中捞月",
+        "poem": [
+            "水中捞月一场空",
+            "画饼充饥总不充"
+        ],
+        "interpretation": "虚幻不实，徒劳无功，认清现实，脚踏实地。",
+        "do": [
+            "反省",
+            "务实"
+        ],
+        "avoid": [
+            "幻想",
+            "投机"
+        ],
+        "luck_color": "淡蓝",
+        "luck_direction": "西南",
+        "luck_number": 2
+    },
+    {
+        "id": 9,
+        "level": "上吉签",
+        "title": "如鱼得水",
+        "poem": [
+            "如鱼得水任遨游",
+            "风云际会占鳌头"
+        ],
+        "interpretation": "环境适宜，才华得展，顺风顺水，诸事如意。",
+        "do": [
+            "求官",
+            "展示"
+        ],
+        "avoid": [
+            "自满",
+            "孤僻"
+        ],
+        "luck_color": "深蓝",
+        "luck_direction": "正北",
+        "luck_number": 1
+    },
+    {
+        "id": 10,
+        "level": "中平签",
+        "title": "守株待兔",
+        "poem": [
+            "守株待兔费心机",
+            "缘木求鱼事难成"
+        ],
+        "interpretation": "方法不当，刻舟求剑，宜变通，不可死守。",
+        "do": [
+            "学习",
+            "改变"
+        ],
+        "avoid": [
+            "固执",
+            "等待"
+        ],
+        "luck_color": "褐色",
+        "luck_direction": "东北",
+        "luck_number": 8
+    },
+    {
+        "id": 11,
+        "level": "上上签",
+        "title": "大展宏图",
+        "poem": [
+            "鹏程万里任翱翔",
+            "扶摇直上九万里"
+        ],
+        "interpretation": "志向远大，前程无量，大展拳脚，必成大器。",
+        "do": [
+            "扩张",
+            "远谋"
+        ],
+        "avoid": [
+            "短视",
+            "保守"
+        ],
+        "luck_color": "金红",
+        "luck_direction": "正南",
+        "luck_number": 9
+    },
+    {
+        "id": 12,
+        "level": "中吉签",
+        "title": "他乡遇友",
+        "poem": [
+            "他乡遇旧喜相逢",
+            "枯树花开色倍红"
+        ],
+        "interpretation": "出门遇贵，得人扶持，意外之喜，合作愉快。",
+        "do": [
+            "交际",
+            "聚会"
+        ],
+        "avoid": [
+            "独处",
+            "孤立"
+        ],
+        "luck_color": "橙色",
+        "luck_direction": "西方",
+        "luck_number": 7
+    },
+    {
+        "id": 13,
+        "level": "下下签",
+        "title": "画蛇添足",
+        "poem": [
+            "画蛇添足招灾祸",
+            "多此一举反受累"
+        ],
+        "interpretation": "弄巧成拙，多管闲事，适可而止，过犹不及。",
+        "do": [
+            "守分",
+            "简约"
+        ],
+        "avoid": [
+            "多事",
+            "逞能"
+        ],
+        "luck_color": "灰色",
+        "luck_direction": "西北",
+        "luck_number": 6
+    },
+    {
+        "id": 14,
+        "level": "上吉签",
+        "title": "喜气临门",
+        "poem": [
+            "喜气临门百事兴",
+            "月圆花好合家欢"
+        ],
+        "interpretation": "家运昌隆，喜事连连，添丁进口，团圆美满。",
+        "do": [
+            "婚嫁",
+            "宴请"
+        ],
+        "avoid": [
+            "争吵",
+            "冷战"
+        ],
+        "luck_color": "粉红",
+        "luck_direction": "西南",
+        "luck_number": 2
+    },
+    {
+        "id": 15,
+        "level": "中平签",
+        "title": "顺其自然",
+        "poem": [
+            "命里有时终须有",
+            "命里无时莫强求"
+        ],
+        "interpretation": "得失随缘，心宽体胖，不必执着，自有安排。",
+        "do": [
+            "随缘",
+            "放下"
+        ],
+        "avoid": [
+            "强求",
+            "焦虑"
+        ],
+        "luck_color": "浅绿",
+        "luck_direction": "东方",
+        "luck_number": 3
+    },
+    {
+        "id": 16,
+        "level": "上上签",
+        "title": "步步高升",
+        "poem": [
+            "更上一层楼外楼",
+            "步步高升占鳌头"
+        ],
+        "interpretation": "仕途顺利，职位高升，薪资增长，地位稳固。",
+        "do": [
+            "晋升",
+            "进修"
+        ],
+        "avoid": [
+            "停滞",
+            "自卑"
+        ],
+        "luck_color": "紫罗兰",
+        "luck_direction": "正北",
+        "luck_number": 1
+    },
+    {
+        "id": 17,
+        "level": "中吉签",
+        "title": "石上栽松",
+        "poem": [
+            "石上栽松根基浅",
+            "虽然难长却长青"
+        ],
+        "interpretation": "虽有困难，但能克服，基础稍弱，需勤加倍。",
+        "do": [
+            "勤奋",
+            "扎根"
+        ],
+        "avoid": [
+            "浮躁",
+            "急功"
+        ],
+        "luck_color": "青色",
+        "luck_direction": "东北",
+        "luck_number": 8
+    },
+    {
+        "id": 18,
+        "level": "下下签",
+        "title": "盲人摸象",
+        "poem": [
+            "盲人摸象不知真",
+            "管中窥豹见一斑"
+        ],
+        "interpretation": "见识短浅，不明真相，易受蒙蔽，需多观察。",
+        "do": [
+            "学习",
+            "咨询"
+        ],
+        "avoid": [
+            "决断",
+            "偏信"
+        ],
+        "luck_color": "黑色",
+        "luck_direction": "正西",
+        "luck_number": 7
+    },
+    {
+        "id": 19,
+        "level": "上吉签",
+        "title": "贵人指引",
+        "poem": [
+            "出门忽遇贵人手",
+            "便有金银满载归"
+        ],
+        "interpretation": "得遇名师，指点迷津，少走弯路，事半功倍。",
+        "do": [
+            "拜师",
+            "求教"
+        ],
+        "avoid": [
+            "自傲",
+            "轻视"
+        ],
+        "luck_color": "黄金",
+        "luck_direction": "西北",
+        "luck_number": 6
+    },
+    {
+        "id": 20,
+        "level": "中平签",
+        "title": "井底之蛙",
+        "poem": [
+            "井底之蛙目光短",
+            "坐井观天笑世人"
+        ],
+        "interpretation": "格局太小，难成大器，走出舒适，方见天地。",
+        "do": [
+            "游历",
+            "开拓"
+        ],
+        "avoid": [
+            "封闭",
+            "自大"
+        ],
+        "luck_color": "深绿",
+        "luck_direction": "正东",
+        "luck_number": 3
+    },
+    {
+        "id": 21,
+        "level": "上上签",
+        "title": "心想事成",
+        "poem": [
+            "有心栽花花不开",
+            "无心插柳柳成荫"
+        ],
+        "interpretation": "意外之喜，顺遂自然，心存善念，必有回响。",
+        "do": [
+            "行善",
+            "许愿"
+        ],
+        "avoid": [
+            "刻意",
+            "算计"
+        ],
+        "luck_color": "玫红",
+        "luck_direction": "正南",
+        "luck_number": 9
+    },
+    {
+        "id": 22,
+        "level": "中吉签",
+        "title": "老蚌生珠",
+        "poem": [
+            "老蚌生珠不易得",
+            "晚来得子喜气多"
+        ],
+        "interpretation": "大器晚成，老来得福，虽迟但到，倍加珍贵。",
+        "do": [
+            "坚持",
+            "保养"
+        ],
+        "avoid": [
+            "灰心",
+            "放弃"
+        ],
+        "luck_color": "珍珠白",
+        "luck_direction": "西南",
+        "luck_number": 2
+    },
+    {
+        "id": 23,
+        "level": "下下签",
+        "title": "火中取栗",
+        "poem": [
+            "火中取栗虽然美",
+            "恐怕烫伤这一双手"
+        ],
+        "interpretation": "风险极大，得不偿失，切勿贪婪，由于不决。",
+        "do": [
+            "避险",
+            "退守"
+        ],
+        "avoid": [
+            "冒险",
+            "贪心"
+        ],
+        "luck_color": "赤红",
+        "luck_direction": "正南",
+        "luck_number": 9
+    },
+    {
+        "id": 24,
+        "level": "上吉签",
+        "title": "春风得意",
+        "poem": [
+            "春风得意马蹄疾",
+            "一日看尽长安花"
+        ],
+        "interpretation": "心情舒畅，诸事顺利，才情洋溢，备受瞩目。",
+        "do": [
+            "创作",
+            "演讲"
+        ],
+        "avoid": [
+            "得意忘形"
+        ],
+        "luck_color": "杏黄",
+        "luck_direction": "东南",
+        "luck_number": 4
+    },
+    {
+        "id": 25,
+        "level": "中平签",
+        "title": "过犹不及",
+        "poem": [
+            "过犹不及中庸道",
+            "恰到好处最为高"
+        ],
+        "interpretation": "凡事适度，不可过度，保持平衡，方能长久。",
+        "do": [
+            "调节",
+            "平衡"
+        ],
+        "avoid": [
+            "极端",
+            "偏激"
+        ],
+        "luck_color": "驼色",
+        "luck_direction": "中央",
+        "luck_number": 5
+    },
+    {
+        "id": 26,
+        "level": "上上签",
+        "title": "否极泰来",
+        "poem": [
+            "否极泰来真君子",
+            "苦尽甘来乐无穷"
+        ],
+        "interpretation": "坏运已过，好运降临，苦难结束，幸福开始。",
+        "do": [
+            "庆祝",
+            "感恩"
+        ],
+        "avoid": [
+            "抱怨",
+            "悲观"
+        ],
+        "luck_color": "紫金",
+        "luck_direction": "正北",
+        "luck_number": 1
+    },
+    {
+        "id": 27,
+        "level": "中吉签",
+        "title": "众星拱月",
+        "poem": [
+            "众星拱月光辉显",
+            "独树一帜立人前"
+        ],
+        "interpretation": "众望所归，领导有方，团队拥护，地位崇高。",
+        "do": [
+            "领导",
+            "组织"
+        ],
+        "avoid": [
+            "独裁",
+            "离群"
+        ],
+        "luck_color": "银色",
+        "luck_direction": "正西",
+        "luck_number": 7
+    },
+    {
+        "id": 28,
+        "level": "下下签",
+        "title": "缘木求鱼",
+        "poem": [
+            "缘木求鱼终不得",
+            "水中捞月一场空"
+        ],
+        "interpretation": "方向错误，徒劳无功，需换思路，切勿执迷。",
+        "do": [
+            "自省",
+            "改道"
+        ],
+        "avoid": [
+            "盲目",
+            "固执"
+        ],
+        "luck_color": "暗灰",
+        "luck_direction": "东北",
+        "luck_number": 8
+    },
+    {
+        "id": 29,
+        "level": "上吉签",
+        "title": "鱼跃龙门",
+        "poem": [
+            "鱼跃龙门身价倍",
+            "一飞冲天在此时"
+        ],
+        "interpretation": "关键时刻，奋力一搏，成功在即，改变命运。",
+        "do": [
+            "冲刺",
+            "拼搏"
+        ],
+        "avoid": [
+            "胆怯",
+            "犹豫"
+        ],
+        "luck_color": "朱红",
+        "luck_direction": "正东",
+        "luck_number": 3
+    },
+    {
+        "id": 30,
+        "level": "中平签",
+        "title": "骑驴找马",
+        "poem": [
+            "骑驴找马且徐行",
+            "莫道行程路不平"
+        ],
+        "interpretation": "暂且安身，等待良机，不可急躁，稳步前行。",
+        "do": [
+            "谋划",
+            "积累"
+        ],
+        "avoid": [
+            "裸辞",
+            "冲动"
+        ],
+        "luck_color": "棕色",
+        "luck_direction": "西南",
+        "luck_number": 2
+    },
+    {
+        "id": 31,
+        "level": "上上签",
+        "title": "紫气东来",
+        "poem": [
+            "紫气东来祥瑞兆",
+            "圣贤出世天下安"
+        ],
+        "interpretation": "大吉大利，吉祥如意，神灵庇佑，万事亨通。",
+        "do": [
+            "祈祷",
+            "修德"
+        ],
+        "avoid": [
+            "作恶",
+            "欺瞒"
+        ],
+        "luck_color": "紫色",
+        "luck_direction": "正东",
+        "luck_number": 3
+    },
+    {
+        "id": 32,
+        "level": "中吉签",
+        "title": "铁树开花",
+        "poem": [
+            "铁树开花千载难",
+            "此时得见喜开颜"
+        ],
+        "interpretation": "极其难得，奇迹发生，倍加珍惜，好运连连。",
+        "do": [
+            "珍惜",
+            "把握"
+        ],
+        "avoid": [
+            "挥霍",
+            "浪费"
+        ],
+        "luck_color": "铁灰",
+        "luck_direction": "西北",
+        "luck_number": 6
+    },
+    {
+        "id": 33,
+        "level": "下下签",
+        "title": "掩耳盗铃",
+        "poem": [
+            "掩耳盗铃自欺人",
+            "终究难逃法网擒"
+        ],
+        "interpretation": "自欺欺人，逃避现实，终将败露，诚实为上。",
+        "do": [
+            "坦白",
+            "面对"
+        ],
+        "avoid": [
+            "撒谎",
+            "逃避"
+        ],
+        "luck_color": "藏青",
+        "luck_direction": "正北",
+        "luck_number": 1
+    },
+    {
+        "id": 34,
+        "level": "上吉签",
+        "title": "花开富贵",
+        "poem": [
+            "花开富贵满堂春",
+            "人逢喜事精神爽"
+        ],
+        "interpretation": "财运亨通，富贵荣华，心情愉快，身体健康。",
+        "do": [
+            "理财",
+            "享乐"
+        ],
+        "avoid": [
+            "吝啬",
+            "愁苦"
+        ],
+        "luck_color": "牡丹红",
+        "luck_direction": "正南",
+        "luck_number": 9
+    },
+    {
+        "id": 35,
+        "level": "中平签",
+        "title": "塞翁失马",
+        "poem": [
+            "塞翁失马焉知福",
+            "福祸相依理自然"
+        ],
+        "interpretation": "坏事变好，好事多磨，平常心对，得失看淡。",
+        "do": [
+            "乐观",
+            "转化"
+        ],
+        "avoid": [
+            "悲观",
+            "绝望"
+        ],
+        "luck_color": "土黄",
+        "luck_direction": "东北",
+        "luck_number": 8
+    },
+    {
+        "id": 36,
+        "level": "上上签",
+        "title": "六六大顺",
+        "poem": [
+            "六六大顺百事亨",
+            "天时地利人和同"
+        ],
+        "interpretation": "圆满结局，诸事顺心，天助自助，无往不利。",
+        "do": [
+            "立业",
+            "成家"
+        ],
+        "avoid": [
+            "背叛",
+            "拆台"
+        ],
+        "luck_color": "大红",
+        "luck_direction": "东南",
+        "luck_number": 4
+    }
+]
